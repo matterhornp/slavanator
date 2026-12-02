@@ -2,9 +2,9 @@
  
 An Akinator-style guessing game for the NRHA, an online Roblox hockey league. Think of any player from Season 7, answer a series of yes/no questions, and Slavanator tries to work out who you picked from a roster of 95 players.
  
-**Play it:** [add live link here]
+**Play it:** [(https://matterhornp.github.io/slavanator/)]
  
-![Screenshot of Slavanator](screenshot.png)
+
  
 ## How it works
  
